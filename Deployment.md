@@ -21,13 +21,13 @@ The following environment variables must be set in Heroku:
 
 #### Deploying Staging or Production for the First Time
 - Create an app in Heroku
-- In the "Deploy" menu of your Heroku app, Integrate your Github account with Heroku
-- Choose bocoup/threeflows as your repo and the production branch as your branch to manually deploy
-- Click the manual deploy button to get make the latest changes to `production` live on your app.
+- In the "Deploy" menu of your Heroku app, integrate your Github account with Heroku
+- Choose "bocoup/threeflows" as your repo and the `teacher-moments` branch as your branch to manually deploy
+- Click the manual deploy button to get make the latest changes to the `teacher-moments` live on your app.
 - Create a database for your app
   - In "Resources" select the "Heroku Postgres" add-on and provision a database. This will add "DATABASE_URL" to your env variable in Heroku
 - Add all [the env variables you need](#required-environment-variables)
-- Run all database migrations in the heroku console
+- Run all database migrations in the [Heroku console](https://devcenter.heroku.com/articles/heroku-dashboard#application-overview)
   ```
   yarn db-migrate-up
   ```
@@ -37,6 +37,6 @@ The following environment variables must be set in Heroku:
 
 #### Deploying Updates to staging
 
-We currently have Github intergrated with Heroku, so merges into the `teacher-moments` branch will deploy automatically to our staging site, [https://teacher-moments-staging.herokuapp.com/](https://teacher-moments-staging.herokuapp.com/).
+We currently have Github intergrated with Heroku, so merges into the `teacher-moments` branch will deploy automatically to our staging site, [https://teacher-moments-staging.herokuapp.com/](https://teacher-moments-staging.herokuapp.com/). Currently database migrations don't happen automatically, so you will need to run them in the [Heroku console](https://devcenter.heroku.com/articles/heroku-dashboard#application-overview) with the command `yarn db-migrate-up`.
 
 #### Deploying Updates to production
