@@ -34,6 +34,7 @@ The following environment variables must be set in Heroku:
 - Create a super admin user
   ```
   yarn workspace server seed:super-admin email="" username="" password=""
+  ```
 
 #### Deploying Updates to Staging
 
