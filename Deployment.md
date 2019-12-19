@@ -26,7 +26,7 @@ The following environment variables must be set in Heroku:
 - Click the manual deploy button to get make the latest changes to `production` live on your app.
 - Create a database for your app
   - In "Resources" select the "Heroku Postgres" add-on and provision a database. This will add "DATABASE_URL" to your env variable in Heroku
-- Add all [the env variables you need](#)
+- Add all [the env variables you need](#required-environment-variables)
 - Run all database migrations in the heroku console
   ```
   yarn db-migrate-up
