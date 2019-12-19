@@ -22,7 +22,7 @@ The following environment variables must be set in Heroku:
 #### Deploying Staging or Production for the First Time
 - Create an app in Heroku
 - In the "Deploy" menu of your Heroku app, integrate your Github account with Heroku
-- Choose "bocoup/threeflows" as your repo and the `teacher-moments` branch as your branch to manually deploy
+- Choose `bocoup/threeflows` as your repo and the `teacher-moments` branch as your branch to manually deploy
 - Click the manual deploy button to get make the latest changes to the `teacher-moments` live on your app.
 - Create a database for your app
   - In "Resources" select the "Heroku Postgres" add-on and provision a database. This will add "DATABASE_URL" to your env variable in Heroku
