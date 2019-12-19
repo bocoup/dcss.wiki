@@ -31,7 +31,7 @@ The following environment variables must be set in Heroku:
   ```
   yarn db-migrate-up
   ```
-- Create a super admin user
+- Create a super admin user. Be sure to fill in your account information in the double quotes below.
   ```
   yarn workspace server seed:super-admin email="" username="" password=""
   ```
