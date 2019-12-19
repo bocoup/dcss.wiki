@@ -17,7 +17,7 @@ The following environment variables must be set in Heroku:
   - SESSION_SECRET # any string you like
 ```
 
-### Staging and Production environment setup
+### Staging and Production Environment Setup
 
 #### Deploying Staging or Production for the First Time
 - Create an app in Heroku
@@ -35,10 +35,10 @@ The following environment variables must be set in Heroku:
   ```
   yarn workspace server seed:super-admin email="" username="" password=""
 
-#### Deploying Updates to staging
+#### Deploying Updates to Staging
 
 We currently have Github intergrated with Heroku, so merges into the `teacher-moments` branch will deploy automatically to our staging site, [https://teacher-moments-staging.herokuapp.com/](https://teacher-moments-staging.herokuapp.com/). Currently database migrations don't happen automatically, so you will need to run them in the [Heroku console](https://devcenter.heroku.com/articles/heroku-dashboard#application-overview) with the command `yarn db-migrate-up`.
 
-#### Deploying Updates to production
+#### Deploying Updates to Production
 
 Once you've decided that your most recent changes look good on [https://teacher-moments-staging.herokuapp.com/](https://teacher-moments-staging.herokuapp.com/), you can choose to manually deploy the `teacher-moments` branch to production. You can find the manual deploy button in the Deploy part of the Heroku dashboard towards the bottom. Don't forget to run `yarn db-migrate-up` in the Heroku console if you have any new migrations to add.
