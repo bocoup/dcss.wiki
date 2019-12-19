@@ -31,10 +31,11 @@ The following environment variables must be set in Heroku:
   ```
   yarn db-migrate-up
   ```
-- Create a super admin user. Be sure to fill in your account information in the double quotes below.
+- Create your first super admin user. Be sure to fill in your account information in the double quotes below.
   ```
   yarn workspace server seed:super-admin email="" username="" password=""
   ```
+  Going forward as a super admin, you can manage user permissions (and create other admins) from the Account Administration UI in the Teacher Moments app.
 
 #### Deploying Updates to Staging
 
