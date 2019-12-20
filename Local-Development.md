@@ -14,9 +14,9 @@
       PGDATABASE=
       PGHOST=
       PGPORT=
-
-      export AWS_PROFILE=
-      export S3_BUCKET=
+      AWS_PROFILE=
+      S3_BUCKET=
+      ENV=dev
       ```
     - If you are using Mac or Linux, export the required environment variables first:
       ```
