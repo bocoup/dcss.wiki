@@ -97,7 +97,7 @@ This linting command also runs on Travis CI when you submit a PR.
   ```
   export $(cat config/dev); SQL_DEBUG=1 yarn dev;
   ```
-* Then create a super admin user with the following commnad. Put the super admin's account details in the double quotes before running.
+* Then create a super admin user with the following command. Put the super admin's account details in the double quotes before running.
   ```
   yarn workspace server seed:super-admin email="" username="" password=""
   ```
