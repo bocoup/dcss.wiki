@@ -1,5 +1,9 @@
 | Permission  | Capability |
 | ----------- | ----------- |
+| create_scenario | can create scenarios |
+| edit_scenario | can edit all scenarios |
+| edit_permissions | can edit a user's permissions |
+| view_run_data | can view participant's run data |
 | create_cohort | can create cohorts  |
 | edit_all_cohorts | can edit all cohorts |
 | edit_own_cohorts | can edit cohorts that I own |
