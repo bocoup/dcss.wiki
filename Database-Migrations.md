@@ -1,4 +1,4 @@
-## Creating Database Migrations
+## Creating Migrations
 
 ```
 yarn create-migration <migration name>
@@ -9,7 +9,7 @@ yarn create-migration create-users-table
 
 db-migrate tool will subsequently create a JS migration file that can be edited in the `migrations` folder.
 
-## Applying Database Migrations
+## Applying Migrations
 
 ```
 yarn db-migrate-up
@@ -20,7 +20,7 @@ This command can be customized with the following options: [https://db-migrate.r
 Example:
 Passing a count: `npm run db-migrate-down -- -c 1`
 
-## Reverting Database Migrations
+## Reverting Migrations
 
 ```
 yarn db-migrate-down
