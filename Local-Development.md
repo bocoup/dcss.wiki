@@ -93,9 +93,9 @@ This linting command also runs on Travis CI when you submit a PR.
 
 ### Seeding a super_admin for local development
 
-* In the terminal, start teacher moments with the correct env vars, db migrations and sql debugging enabled: 
+* In the terminal, start teacher moments with the correct env vars and sql debugging enabled: 
   ```
-  export $(cat config/dev); yarn db-migrate-up; SQL_DEBUG=1 yarn dev;
+  export $(cat config/dev); SQL_DEBUG=1 yarn dev;
   ```
 * Then create a super admin user with the following commnad. Put the super admin's account details in the double quotes before running.
   ```
