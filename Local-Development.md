@@ -101,3 +101,4 @@ This linting command also runs on Travis CI when you submit a PR.
   ```
   yarn workspace server seed:super-admin email="" username="" password=""
   ```
+You can now log in as your super user and adjust permissions for any other user as needed. 
