@@ -42,5 +42,4 @@ The following environment variables must be set in Heroku:
   - S3_BUCKET # set up an Amazon S3 account for storing audio
   - AWS_ACCESS_KEY_ID
   - AWS_SECRET_ACCESS_KEY
-  - SESSION_SECRET # any string you like
 ```
