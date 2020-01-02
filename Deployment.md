@@ -1,22 +1,3 @@
-### Required Environment Variables
-The following environment variables must be set in Heroku:
-
-```bash
-  - ENV # production
-  - SESSION_SECRET # any text you choose
-  - DATABASE_URL # should be added automatically by your Herkou Postgres database
-  - PGDATABASE # database name. You can find this and the rest of the database connection info can come from [the DATABASE_URL](https://devcenter.heroku.com/changelog-items/438)
-  - PGHOST # no port necessary
-  - PGUSER
-  - PGPASSWORD
-  - WATSON_KEY # necessary for audio transcription
-  - WATSON_URL
-  - S3_BUCKET # set up an Amazon S3 account for storing audio
-  - AWS_ACCESS_KEY_ID
-  - AWS_SECRET_ACCESS_KEY
-  - SESSION_SECRET # any string you like
-```
-
 ### Staging and Production Environment Setup
 
 #### Deploying Staging or Production for the First Time
@@ -44,3 +25,22 @@ We currently have Github intergrated with Heroku, so merges into the `teacher-mo
 #### Deploying Updates to Production
 
 Once you've decided that your most recent changes look good on [https://teacher-moments-staging.herokuapp.com/](https://teacher-moments-staging.herokuapp.com/), you can choose to manually deploy the `teacher-moments` branch to production. You can find the manual deploy button in the Deploy part of the Heroku dashboard towards the bottom. Don't forget to run `yarn db-migrate-up` in the Heroku console if you have any new migrations to add.
+
+### Required Environment Variables
+The following environment variables must be set in Heroku:
+
+```bash
+  - ENV # production
+  - SESSION_SECRET # any text you choose
+  - DATABASE_URL # should be added automatically by your Herkou Postgres database
+  - PGDATABASE # database name. You can find this and the rest of the database connection info can come from [the DATABASE_URL](https://devcenter.heroku.com/changelog-items/438)
+  - PGHOST # no port necessary
+  - PGUSER
+  - PGPASSWORD
+  - WATSON_KEY # necessary for audio transcription
+  - WATSON_URL
+  - S3_BUCKET # set up an Amazon S3 account for storing audio
+  - AWS_ACCESS_KEY_ID
+  - AWS_SECRET_ACCESS_KEY
+  - SESSION_SECRET # any string you like
+```
