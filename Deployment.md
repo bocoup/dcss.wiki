@@ -33,7 +33,7 @@ The following environment variables must be set in Heroku:
   - ENV # production
   - SESSION_SECRET # any text you choose
   - DATABASE_URL # should be added automatically by your Herkou Postgres database
-  - PGDATABASE # database name. You can find this and the rest of the database connection info can come from [the DATABASE_URL](https://devcenter.heroku.com/changelog-items/438)
+  - PGDATABASE # database name. You can find this and the rest of the database connection info can come from the DATABASE_URL (https://devcenter.heroku.com/changelog-items/438)
   - PGHOST # no port necessary
   - PGUSER
   - PGPASSWORD
