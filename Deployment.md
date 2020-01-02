@@ -43,3 +43,12 @@ The following environment variables must be set in Heroku:
   - AWS_ACCESS_KEY_ID
   - AWS_SECRET_ACCESS_KEY
 ```
+
+### Optional Environment Variables
+
+Use the variables below if you are setting up a private label deployment and need branding different from the TSL Teacher Moments project.
+
+```bash
+- DCSS_BRAND_NAME_TITLE # Title of your project
+- DCSS_BRAND_LOGO # URL for where your project's logo is hosted
+```
