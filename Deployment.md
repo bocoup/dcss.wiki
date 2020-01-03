@@ -12,7 +12,9 @@
   ```
   yarn db-migrate-up
   ```
-- Create your first super admin user. Be sure to fill in your account information in the double quotes below.
+#### Seed the first admin user
+
+Create your first super admin user. Be sure to fill in your account information in the double quotes below.
   ```
   yarn workspace server seed:super-admin email="" username="" password=""
   ```
