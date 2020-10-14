@@ -3,8 +3,8 @@
 #### Deploying Staging or Production for the First Time
 - Create an app in Heroku
 - In the "Deploy" menu of your Heroku app, integrate your Github account with Heroku
-- Choose `bocoup/threeflows` as your repo and the `teacher-moments` branch as your branch to manually deploy
-- Click the manual deploy button to get make the latest changes to the `teacher-moments` live on your app.
+- Choose `bocoup/dcss` as your repo and the `main` branch as your branch to manually deploy
+- Click the manual deploy button to get make the latest changes to the `main` live on your app.
 - Create a database for your app
   - In "Resources" select the "Heroku Postgres" add-on and provision a database. This will add "DATABASE_URL" to your env variable in Heroku
 - Add all [the env variables you need](#required-environment-variables)
@@ -22,11 +22,11 @@ Create your first super admin user. Be sure to fill in your account information 
 
 #### Deploying Updates to Staging
 
-We currently have Github intergrated with Heroku, so merges into the `teacher-moments` branch will deploy automatically to our staging site, [https://teacher-moments-staging.herokuapp.com/](https://teacher-moments-staging.herokuapp.com/). Currently database migrations don't happen automatically, so you will need to run them in the [Heroku console](https://devcenter.heroku.com/articles/heroku-dashboard#application-overview) with the command `yarn db-migrate-up`.
+We currently have Github integrated with Heroku, so merges into the `main` branch will deploy automatically to our staging site, [https://teacher-moments-staging.herokuapp.com/](https://teacher-moments-staging.herokuapp.com/). Currently database migrations don't happen automatically, so you will need to run them in the [Heroku console](https://devcenter.heroku.com/articles/heroku-dashboard#application-overview) with the command `yarn db-migrate-up`.
 
 #### Deploying Updates to Production
 
-Once you've decided that your most recent changes look good on [https://teacher-moments-staging.herokuapp.com/](https://teacher-moments-staging.herokuapp.com/), you can choose to manually deploy the `teacher-moments` branch to production. You can find the manual deploy button in the Deploy part of the Heroku dashboard towards the bottom. Don't forget to run `yarn db-migrate-up` in the Heroku console if you have any new migrations to add.
+Once you've decided that your most recent changes look good on [https://teacher-moments-staging.herokuapp.com/](https://teacher-moments-staging.herokuapp.com/), you can choose to manually deploy the `main` branch to production. You can find the manual deploy button in the Deploy part of the Heroku dashboard towards the bottom. Don't forget to run `yarn db-migrate-up` in the Heroku console if you have any new migrations to add.
 
 ### Required Environment Variables
 The following environment variables must be set in Heroku:
