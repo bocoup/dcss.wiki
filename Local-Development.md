@@ -78,7 +78,7 @@ This linting command also runs on Travis CI when you submit a PR.
 4. Initialize local database
     - The following  should be run with a `$PGUSER` & `$PGPASSWORD` for a super user who can create databases and roles (see step 1):
       ```
-      yarn db-init-local
+      yarn db-init:dev
       ```
       This command creates a database called `teachermoments` and then sets up a role called tm and then creates all of the tables in `teachermoments`.
 
