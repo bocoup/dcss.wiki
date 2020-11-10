@@ -6,18 +6,30 @@
 1. Install Dependencies:
   `yarn install`
 1. Set up local database: [Local Database Setup](#local-database-setup)
-1. Start the development server
+1. Set up local environment configuration
     - This is the list of all environment variables that are are pre-populated in `config/dev`, need to be exported prior to running the Teacher Moments server:
       ```
-      PGUSER=
-      PGPASSWORD=
-      PGDATABASE=
-      PGHOST=
-      PGPORT=
-      AWS_PROFILE=
-      S3_BUCKET=
       ENV=dev
       ```
+    - Run `heroku config --app teacher-moments-staging --shell` and copy the output for the following into `config/dev`: 
+      ```
+      AWS_ACCESS_KEY_ID=
+      AWS_SECRET_ACCESS_KEY=
+      DCSS_BRAND_LOGO=
+      DCSS_BRAND_NAME_TITLE=
+      DCSS_BRAND_OWNER=
+      S3_BUCKET=
+      SENDGRID_API_KEY=
+      SENDGRID_SENDER=
+      SQL_DEBUG=
+      WATSON_SPEECHTOTEXT_KEY=
+      WATSON_SPEECHTOTEXT_URL=
+      WATSON_VISREC_KEY=
+      WATSON_VISREC_URL=
+      ```
+
+
+1. Start the development server
     - If you are using Mac or Linux, export the required environment variables first:
       ```
       export $(cat config/dev)
