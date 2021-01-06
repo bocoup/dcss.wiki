@@ -6,8 +6,7 @@
 1. Install Dependencies:
   `yarn install`
 1. Set up local database: [Local Database Setup](#local-database-setup)
-1. Download Heroku CLI and make a Heroku account if you do not have one. You will need to be added to the Heroku app "teacher-moments-staging".
-    - https://devcenter.heroku.com/articles/heroku-cli#download-and-install
+1. Download [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli#download-and-install) and make a Heroku account if you do not have one. You will need to be added to the Heroku app "teacher-moments-staging".
 1. Set up local environment configuration
     - This is the list of all environment variables that are are pre-populated in `config/dev`, need to be exported prior to running the Teacher Moments server:
       ```
