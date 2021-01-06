@@ -6,12 +6,14 @@
 1. Install Dependencies:
   `yarn install`
 1. Set up local database: [Local Database Setup](#local-database-setup)
+1. Download Heroku CLI and make a Heroku account if you do not have one. You will need to be added to the Heroku app "teacher-moments-staging".
+    - https://devcenter.heroku.com/articles/heroku-cli#download-and-install
 1. Set up local environment configuration
     - This is the list of all environment variables that are are pre-populated in `config/dev`, need to be exported prior to running the Teacher Moments server:
       ```
       ENV=dev
       ```
-    - Run `heroku config --app teacher-moments-staging --shell` and copy the output for the following into `config/dev`: 
+    - Run `heroku config --app teacher-moments-staging --shell` and copy the output for the following into `config/dev-heroku-secrets`: 
       ```
       AWS_ACCESS_KEY_ID=
       AWS_SECRET_ACCESS_KEY=
@@ -32,15 +34,11 @@
 1. Start the development server
     - If you are using Mac or Linux, export the required environment variables first:
       ```
-      export $(cat config/dev)
+      source config/dev; source config/dev-heroku-secrets;
       ```
     - And then run the dev server with:
       ```
       yarn dev
-      ```
-    - All at once:
-      ```
-      export $(cat config/dev); yarn dev
       ```
       ...You should see your local site at http://localhost:3000.
 
@@ -56,7 +54,7 @@ This linting command also runs on Travis CI when you submit a PR.
 
 1. Export `config/dev`
     ```
-    export $(cat config/dev);
+    source config/dev;
     ```
     You may need to run:
     ```
@@ -109,7 +107,7 @@ This linting command also runs on Travis CI when you submit a PR.
   ```
   export $(cat config/dev); SQL_DEBUG=1 yarn dev;
   ```
-* Then create a super admin user with the following command. Put the super admin's account details in the double quotes before running.
+* Then create a super admin user with the following command for a NEW user, you cannot run this command on an existing user. Put the new super admin's account details in the double quotes before running.
   ```
   yarn workspace server seed:super-admin email="" username="" password=""
   ```
